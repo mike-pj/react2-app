@@ -1,0 +1,3 @@
+Create your git in the root
+root: react2-app
+In terminal type: git init
